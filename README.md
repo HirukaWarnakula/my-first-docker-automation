@@ -27,7 +27,12 @@ you can pull and run this image directly from Docker Hub:
 ```bash
 docker run hirukawarnakula/my-firt-automation:v1
 
-📸 Output Screenshot
+```
+
+
+## 📸 Output Screenshot
+![Docker Output](./output-screenshot.jpeg)
+
 Created by Hiruka Warnakula - Final Year IT Undergraduate.
 
 
